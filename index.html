@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NESTORA - Smart solutions for a more beautiful and organized home.">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>NESTORA | Home Made Smarter</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f5ef;
+      color: #252820;
+    }
+    header {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 7%;
+      background: #fff;
+    }
+    .logo {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 3px;
+    }
+    nav { display: flex; gap: 28px; }
+    nav a {
+      color: #252820;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .hero {
+      min-height: 490px;
+      padding: 90px 8%;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(110deg, #e8e4d8, #f7f5ef);
+    }
+    .hero-content { max-width: 570px; }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      color: #777866;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1.05;
+      font-weight: 400;
+      margin-bottom: 22px;
+    }
+    .hero p {
+      color: #62645a;
+      line-height: 1.8;
+      max-width: 410px;
+      margin-bottom: 30px;
+    }
+    .button {
+      display: inline-block;
+      background: #30372d;
+      color: white;
+      text-decoration: none;
+      padding: 16px 27px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .section {
+      padding: 75px 7%;
+      text-align: center;
+    }
+    .section h2 {
+      font-family: Georgia, serif;
+      font-size: 38px;
+      font-weight: 400;
+      margin-bottom: 12px;
+    }
+    .intro {
+      color: #777;
+      margin-bottom: 38px;
+      font-size: 14px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      text-align: left;
+    }
+    .product { background: white; }
+    .product img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+    }
+    .product-info { padding: 19px; }
+    .product h3 {
+      font-family: Georgia, serif;
+      font-size: 20px;
+      font-weight: 400;
+      margin-bottom: 8px;
+    }
+    .product p {
+      color: #777;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .story {
+      background: #e9e7df;
+      padding: 75px 10%;
+      text-align: center;
+    }
+    .story h2 {
+      font-family: Georgia, serif;
+      font-size: 37px;
+      font-weight: 400;
+      margin-bottom: 18px;
+    }
+    .story p {
+      max-width: 580px;
+      margin: auto;
+      color: #65665d;
+      line-height: 1.9;
+    }
+    footer {
+      background: #30372d;
+      color: white;
+      padding: 38px 7%;
+      text-align: center;
+    }
+    footer p {
+      font-size: 12px;
+      color: #d4d5ce;
+      margin-top: 12px;
+    }
+    @media (max-width: 650px) {
+      header { padding: 0 5%; height: 65px; }
+      nav { gap: 12px; }
+      nav a { font-size: 11px; }
+      .logo { font-size: 21px; }
+      .hero { min-height: 420px; padding: 65px 7%; }
+      .products { grid-template-columns: 1fr; }
+      .section { padding: 55px 7%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">NESTORA.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">A better way to live</div>
+      <h1>Make room for a better life.</h1>
+      <p>
+        Discover thoughtful home essentials designed
+        to bring simplicity, beauty and order into
+        your everyday life.
+      </p>
+      <a class="button" href="#collection">Explore collection</a>
+    </div>
+  </section>
+
+  <section class="section" id="collection">
+    <h2>Discover NESTORA</h2>
+    <p class="intro">Simple solutions. Beautiful spaces.</p>
+
+    <div class="products">
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=700" alt="Organized home interior">
+        <div class="product-info">
+          <h3>Smart Organization</h3>
+          <p>Discover new ways to make the most of your space.</p>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="Minimal modern living room">
+        <div class="product-info">
+          <h3>Modern Living</h3>
+          <p>Thoughtful details for a more beautiful home.</p>
+        </div>
+      </article>
+
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=700" alt="Elegant organized home">
+        <div class="product-info">
+          <h3>Everyday Essentials</h3>
+          <p>Practical ideas to simplify your daily routine.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="story" id="about">
+    <h2>Less clutter. More living.</h2>
+    <p>
+      At NESTORA, we believe a beautiful home
+      starts with thoughtful choices.
+      Our vision is to make everyday living
+      simpler, smarter and more inspiring.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <div class="logo">NESTORA.</div>
+  <p>HOME MADE SMARTER.</p>
+  <p>© 2026 NESTORA. All rights reserved.</p>
+  <p>Concept store – products and checkout coming soon.</p>
+</footer>
+
+</body>
+</html>
